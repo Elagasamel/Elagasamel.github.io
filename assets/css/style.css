@@ -507,6 +507,83 @@ section .container {
 .interests .icon-box:hover {
   background: rgba(255, 255, 255, 0.12);
 }
+/*--------------------------------------------------------------
+# Interests / Core Focus
+--------------------------------------------------------------*/
+.interests .icon-box {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.interests .icon-box i {
+  font-size: 32px;
+  padding-right: 10px;
+  line-height: 1;
+  display: inline-block;
+  transition: transform 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.interests .icon-box h3 {
+  font-weight: 700;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  font-size: 16px;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+/*--------------------------------------------------------------
+# Animations Core Focus (Déclenchement à l'ouverture de section)
+--------------------------------------------------------------*/
+/* État masqué avant l'ouverture de l'onglet */
+section:not(.section-show) .interests .row > div {
+  opacity: 0;
+  transform: translateY(25px) scale(0.95);
+}
+
+/* Animation lancée quand .section-show devient actif */
+section.section-show .interests .row > div {
+  animation: fadeUpInterest 0.6s cubic-bezier(0.25, 0.8, 0.25, 1) both;
+}
+
+/* Délai en cascade sur les 4 cartes */
+section.section-show .interests .row > div:nth-child(1) { animation-delay: 0.15s; }
+section.section-show .interests .row > div:nth-child(2) { animation-delay: 0.30s; }
+section.section-show .interests .row > div:nth-child(3) { animation-delay: 0.45s; }
+section.section-show .interests .row > div:nth-child(4) { animation-delay: 0.60s; }
+
+@keyframes fadeUpInterest {
+  0% {
+    opacity: 0;
+    transform: translateY(25px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Effets au survol (Hover) */
+.interests .icon-box:hover {
+  transform: translateY(-6px);
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(24, 210, 110, 0.45);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.interests .icon-box:hover i {
+  transform: scale(1.2) rotate(-6deg);
+}
+
+.interests .icon-box:hover h3 {
+  color: #18d26e;
+}
 
 /*--------------------------------------------------------------
 # Testimonials
