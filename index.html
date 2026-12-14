@@ -1542,6 +1542,26 @@ A cornerstone of my professional approach is an unwavering eagerness to embrace 
 
   <!-- Template Main JS File -->
   <script src="assets/js/main.js"></script>
+   <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const interestsSection = document.querySelector(".interests");
+    if (!interestsSection) return;
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+        } else {
+          // Réinitialise si tu quittes la section pour pouvoir re-tester
+          entry.target.classList.remove("is-visible");
+        }
+      });
+    }, { threshold: 0.2 }); // Se déclenche dès que 20% du bloc est visible
+
+    observer.observe(interestsSection);
+  });
+</script>
+   
 
 </body>
 
