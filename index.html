@@ -960,69 +960,220 @@ A cornerstone of my professional approach is an unwavering eagerness to embrace 
   </ul>
 </div>
         
-    <div class="row">
-      <div class="col-lg-12">
-        <h3 class="resume-title">Core Industry Certifications</h3>
+<style>
+  .cert-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(24, 210, 110, 0.25);
+    border-radius: 12px;
+    padding: 25px;
+    height: 100%;
+    transition: all 0.3s ease-in-out;
+  }
+  .cert-card:hover {
+    transform: translateY(-6px);
+    border-color: #18d26e;
+    box-shadow: 0 10px 25px rgba(24, 210, 110, 0.15);
+    background: rgba(255, 255, 255, 0.07);
+  }
+  .cert-card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .cert-card-header i {
+    font-size: 24px;
+    color: #18d26e;
+    background: rgba(24, 210, 110, 0.12);
+    padding: 10px;
+    border-radius: 8px;
+  }
+  .cert-card-header h4 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #fff;
+  }
+  .cert-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .cert-list li {
+    margin-bottom: 14px;
+    font-size: 14px;
+    color: #e0e0e0;
+    line-height: 1.5;
+  }
+  .cert-list li a {
+    color: #e0e0e0;
+    text-decoration: none;
+    transition: color 0.2s ease;
+    display: inline-flex;
+    align-items: baseline;
+    gap: 6px;
+  }
+  .cert-list li a:hover {
+    color: #18d26e;
+  }
+  .cert-badge-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 6px;
+  }
+  .cert-pill {
+    background: rgba(24, 210, 110, 0.12);
+    border: 1px solid rgba(24, 210, 110, 0.35);
+    color: #18d26e !important;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+  }
+  .cert-pill:hover {
+    background: #18d26e;
+    color: #000 !important;
+  }
+</style>
 
-        <div class="resume-item">
-          <h4>Cloud, Infrastructure as Code &amp; Multi-Cloud</h4>
-          <ul>
-            <li><a href="https://www.credly.com/badges/c578bf5d-fab8-4d71-866e-2f97ae7c2b75/public_url" target="_blank" rel="noopener"><strong>HashiCorp Certified:</strong> Terraform Associate (004)</a></li>
-            <li><a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=CB4FD77D5B16A79E54B5281CFCAFB7CC2B7F62884B3B6A3E3E3356CB2DA88A9C" target="_blank" rel="noopener"><strong>Oracle Cloud Infrastructure:</strong> Certified DevOps Professional (2025)</a></li>
-            <li><a href="https://www.credly.com/badges/4c4b36ab-dfad-41fd-8966-b245e09436cd/public_url" target="_blank" rel="noopener"><strong>AWS Certified:</strong> Cloud Practitioner (CLF-C02)</a></li>
-            <li><a href="https://learn.microsoft.com/api/credentials/share/en-us/Elagasamel-3867/F285B412796D7202?sharingId=38741FFDC6F718F3" target="_blank" rel="noopener"><strong>Microsoft Certified:</strong> Azure Fundamentals (AZ-900)</a></li>
-            <li><a href="https://www.credly.com/badges/199225b3-16a5-446b-8017-95593c9cddea/public_url" target="_blank" rel="noopener"><strong>Aviatrix Certified Engineer (ACE):</strong> Multicloud Network Associate</a></li>
-            <li>
-              <strong>Oracle Foundations:</strong> 
-              <a href="https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=156B84AB408C8728239D9678254306976D57C6DC5305AFD86BB6F066D34CACCF" target="_blank" rel="noopener">Multicloud</a> &bull; 
-              <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=070EF907BA56DD26D5283B6BBAC1028767262CF6FB660ABF542BE08823324395" target="_blank" rel="noopener">OCI Cloud</a> &bull; 
-              <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=CB4FD77D5B16A79E54B5281CFCAFB7CC2B7F62884B3B6A3E3E3356CB2DA88A9C" target="_blank" rel="noopener">Data Center Operations</a>
-            </li>
-          </ul>
-        </div>
+<div class="row gy-4">
+  <div class="col-lg-12">
+    <h3 class="resume-title">Core Industry Certifications</h3>
+  </div>
 
-        <div class="resume-item">
-          <h4>FinOps, CI/CD &amp; DevSecOps</h4>
-          <ul>
-            <li><a href="https://learn.kodekloud.com/certificate/b6e25ecf-40c8-40b4-9bcf-cba737cc43a5" target="_blank" rel="noopener"><strong>FinOps:</strong> Certified Practitioner</a></li>
-            <li>
-              <strong>Harness Certified Developer:</strong> 
-              <a href="https://www.credly.com/badges/9313e595-184a-4f97-ae5a-7a3f1a3b5926/public_url" target="_blank" rel="noopener">IaC Management</a> &bull; 
-              <a href="https://www.credly.com/badges/955afd18-4637-4462-bf01-771e9c89db5d/public_url" target="_blank" rel="noopener">CD &amp; GitOps</a> &bull; 
-              <a href="https://www.credly.com/badges/eaf4e90f-b9ba-4cff-acba-98d188f526ab/public_url" target="_blank" rel="noopener">Cloud Cost Management</a> &bull; 
-              <a href="https://www.credly.com/badges/f668d1eb-5a10-4ad9-94c8-32ef080d041c/public_url" target="_blank" rel="noopener">Security Testing Orchestration</a>
-            </li>
-            <li><strong>Qualys Certified Specialist:</strong> TotalCloud &bull; Kubernetes &amp; Container Security &bull; Vulnerability Management (VMDR)</li>
-            <li><a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=9D7E97ED05D6B08215C035A3102D793DAAF9C7B95E0B30880D88E44790D70AB4" target="_blank" rel="noopener"><strong>New Relic:</strong> Verified Foundations Certification</a></li>
-            <li><a href="https://alison.com/certification/check/9d9b43f9ef" target="_blank" rel="noopener"><strong>ISO/IEC 27001:</strong> Information Security Management Systems (ISMS)</a></li>
-          </ul>
-        </div>
-
-        <div class="resume-item">
-          <h4>Additional Credentials &amp; Specializations</h4>
-          <ul>
-            <li>
-              <strong>Linux Foundation:</strong> 
-              <a href="https://www.credly.com/badges/fb6a7a8b-ba40-47f5-809f-4a125043794e/public_url" target="_blank" rel="noopener">Scaling Cloud Native Apps with KEDA</a> &bull; 
-              <a href="https://www.credly.com/badges/7ab62118-a29b-4313-9cc0-be8deed67831/public_url" target="_blank" rel="noopener">OpenTofu</a> &bull; 
-              <a href="https://www.credly.com/badges/89356bd8-ef1e-46d2-8e75-9ce545cd5f11/public_url" target="_blank" rel="noopener">OpenSSF Scorecard</a> &bull; 
-              <a href="https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/835322ea-050b-4be5-b42b-f1dcd55fd729-elagas-amel-a96dd773-9fc5-4e96-9ade-de6328f66a4d-certificate.pdf" target="_blank" rel="noopener">OWASP Top 10</a>
-            </li>
-            <li>
-              <strong>Oracle AI &amp; Data Foundations:</strong> 
-              <a href="https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=AA33966076DC3ADBC2BD97A7FF9CE262B84B3B3335121B6DBA6532F687F95F00" target="_blank" rel="noopener">Agentic AI</a> &bull; 
-              <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=9D7E97ED05D6B08215C035A3102D793DAAF9C7B95E0B30880D88E44790D70AB4" target="_blank" rel="noopener">OCI AI</a> &bull; 
-              <a href="https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=9E5E2365670F49992E1326C4C69A803643B2F5A841264F643F2B5FE0960D2C20" target="_blank" rel="noopener">AI Database</a> &bull; 
-              <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=CB4FD77D5B16A79E54B5281CFCAFB7CC2B7F62884B3B6A3E3E3356CB2DA88A9C" target="_blank" rel="noopener">Data Platform</a>
-            </li>
-            <li><strong>Agile &amp; Big Data:</strong> Professional Scrum Master (PSM I) &bull; IBM Big Data Engineer Mastery Award</li>
-          </ul>
-        </div>
+  <!-- Carte 1 : Cloud & IaC -->
+  <div class="col-lg-4 col-md-6">
+    <div class="cert-card">
+      <div class="cert-card-header">
+        <i class="bi bi-cloud-check"></i>
+        <h4>Cloud, IaC &amp; Multi-Cloud</h4>
       </div>
+      <ul class="cert-list">
+        <li>
+          <a href="https://credly.com" target="_blank" rel="noopener">
+            <span>🏅 <strong>HashiCorp:</strong> Terraform Associate (004)</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://oracle.com" target="_blank" rel="noopener">
+            <span>🏅 <strong>Oracle Cloud:</strong> DevOps Professional (2025)</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://credly.com" target="_blank" rel="noopener">
+            <span>🏅 <strong>AWS:</strong> Cloud Practitioner (CLF-C02)</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://microsoft.com" target="_blank" rel="noopener">
+            <span>🏅 <strong>Microsoft:</strong> Azure Fundamentals (AZ-900)</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://credly.com" target="_blank" rel="noopener">
+            <span>🏅 <strong>Aviatrix (ACE):</strong> Multicloud Network</span>
+          </a>
+        </li>
+        <li>
+          <strong>Oracle Foundations:</strong>
+          <div class="cert-badge-group">
+            <a class="cert-pill" href="https://oracle.com" target="_blank" rel="noopener">Multicloud</a>
+            <a class="cert-pill" href="https://oracle.com" target="_blank" rel="noopener">OCI Cloud</a>
+            <a class="cert-pill" href="https://oracle.com" target="_blank" rel="noopener">Data Center</a>
+          </div>
+        </li>
+      </ul>
     </div>
   </div>
-</section>
 
+  <!-- Carte 2 : FinOps, CI/CD & DevSecOps -->
+  <div class="col-lg-4 col-md-6">
+    <div class="cert-card">
+      <div class="cert-card-header">
+        <i class="bi bi-shield-lock"></i>
+        <h4>FinOps, CI/CD &amp; DevSecOps</h4>
+      </div>
+      <ul class="cert-list">
+        <li>
+          <a href="https://kodekloud.com" target="_blank" rel="noopener">
+            <span>🏅 <strong>FinOps:</strong> Certified Practitioner</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://oracle.com" target="_blank" rel="noopener">
+            <span>🏅 <strong>New Relic:</strong> Verified Foundations</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://alison.com" target="_blank" rel="noopener">
+            <span>🏅 <strong>ISO/IEC 27001:</strong> Security Management</span>
+          </a>
+        </li>
+        <li>
+          <strong>Harness Certified Developer:</strong>
+          <div class="cert-badge-group">
+            <a class="cert-pill" href="https://credly.com" target="_blank" rel="noopener">IaC</a>
+            <a class="cert-pill" href="https://credly.com" target="_blank" rel="noopener">CD &amp; GitOps</a>
+            <a class="cert-pill" href="https://credly.com" target="_blank" rel="noopener">Cloud Cost</a>
+            <a class="cert-pill" href="https://credly.com" target="_blank" rel="noopener">Security Testing</a>
+          </div>
+        </li>
+        <li>
+          <strong>Qualys Certified Specialist:</strong>
+          <div class="cert-badge-group">
+            <span class="cert-pill">TotalCloud</span>
+            <span class="cert-pill">K8s Security</span>
+            <span class="cert-pill">VMDR</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Carte 3 : Specializations -->
+  <div class="col-lg-4 col-md-12">
+    <div class="cert-card">
+      <div class="cert-card-header">
+        <i class="bi bi-cpu"></i>
+        <h4>AI, Cloud Native &amp; Agile</h4>
+      </div>
+      <ul class="cert-list">
+        <li>
+          <strong>Linux Foundation:</strong>
+          <div class="cert-badge-group">
+            <a class="cert-pill" href="https://credly.com" target="_blank" rel="noopener">KEDA</a>
+            <a class="cert-pill" href="https://credly.com" target="_blank" rel="noopener">OpenTofu</a>
+            <a class="cert-pill" href="https://credly.com" target="_blank" rel="noopener">OpenSSF</a>
+            <a class="cert-pill" href="https://amazonaws.com" target="_blank" rel="noopener">OWASP Top 10</a>
+          </div>
+        </li>
+        <li>
+          <strong>Oracle AI &amp; Data Foundations:</strong>
+          <div class="cert-badge-group">
+            <a class="cert-pill" href="https://oracle.com" target="_blank" rel="noopener">Agentic AI</a>
+            <a class="cert-pill" href="https://oracle.com" target="_blank" rel="noopener">OCI AI</a>
+            <a class="cert-pill" href="https://oracle.com" target="_blank" rel="noopener">AI Database</a>
+            <a class="cert-pill" href="https://oracle.com" target="_blank" rel="noopener">Data Platform</a>
+          </div>
+        </li>
+        <li style="margin-top: 15px;">
+          <span>🏆 <strong>Agile:</strong> Professional Scrum Master (PSM I)</span>
+        </li>
+        <li>
+          <span>🏆 <strong>IBM:</strong> Big Data Engineer Mastery Award</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+  </div>
+</section>
 
 <!-- ======= Services Section ======= -->
 <section id="services" class="services">
